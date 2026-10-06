@@ -45,8 +45,8 @@
     "publish": [
       {
         "provider": "github",
-        "owner": "empresa",
-        "repo": "gestao-equipes"
+        "owner": "Zucarelli404",
+        "repo": "TCC-gest-oequipe"
       }
     ],
     "files": [
